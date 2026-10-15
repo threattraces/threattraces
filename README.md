@@ -7,7 +7,7 @@
 │                                                                              │
 │  ┌────────────────────────────────────────────────────────────────────────┐  │
 │  │ Trace · Aspiring Cyber Threat Intelligence Analyst                     │  │
-│  │ Focus: CTI · DFIR · Incident Response · Threat Hunting                 │  │
+│  │ Focus: CTI · Offsec · Detection Engineering · Threat Hunting           │  │
 │  │ Background: 5+ years in Observability                                  │  │
 │  └────────────────────────────────────────────────────────────────────────┘  │
 │                                                                              │
@@ -15,7 +15,7 @@
 │                                                                              │
 │  [security]     CTI · DFIR · Threat Hunting · Malware Analysis               │
 │  [detection]    Sigma · MITRE ATT&CK · IOC Analysis                          │
-│  [observability]Zabbix · Datadog · Grafana · Prometheus · Loki               │
+│  [observability] Zabbix · Datadog · Grafana · Prometheus · Loki              │
 │  [cloud]        AWS · Docker · Kubernetes · Terraform                        │
 │  [scripting]    Python · Go · Bash                                           │
 │  [os]           Linux                                                        │
