@@ -7,7 +7,7 @@
 │                                                                              │
 │  ┌────────────────────────────────────────────────────────────────────────┐  │
 │  │ Trace · Aspiring Cyber Threat Intelligence Analyst                     │  │
-│  │ Focus: CTI · Offsec · Detection Engineering · Threat Hunting           │  │
+│  │ Focus: CTI · DFIR · Detection Engineering · Threat Hunting             │  │
 │  │ Background: 5+ years in Observability                                  │  │
 │  └────────────────────────────────────────────────────────────────────────┘  │
 │                                                                              │
@@ -23,8 +23,6 @@
 │  $ cat learning.log                                                          │
 │                                                                              │
 │  > HTB Academy (CJCA Path)                                                   │
-│  > Let's Defend                                                              │
-│  > CyberDefenders                                                            │
 │  > Windows & Linux Forensics                                                 │
 │  > Malware Analysis                                                          │
 │                                                                              │
